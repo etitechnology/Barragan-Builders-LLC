@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barragan Builders LLC | Trusted Family Craftsmanship in Orange County</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Work Sans', sans-serif; background-color: #fdfaf6; color: #333; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-terracotta { background-color: #ec4913; }
+        .text-terracotta { color: #ec4913; }
+        .bg-sand { background-color: #f5e6d3; }
+        .bg-charcoal { background-color: #2c2c2c; }
+        .btn-terracotta { background-color: #ec4913; color: white; transition: all 0.3s ease; }
+        .btn-terracotta:hover { background-color: #d13d0e; transform: translateY(-2px); }
+        .service-image { height: 400px; object-fit: cover; border-radius: 12px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-sand">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-terracotta">Barragan Builders LLC</div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wider">
+                <a href="#services" class="hover:text-terracotta">Services</a>
+                <a href="#why-us" class="hover:text-terracotta">About</a>
+                <a href="#reviews" class="hover:text-terracotta">Reviews</a>
+                <a href="#contact" class="hover:text-terracotta">Contact</a>
+            </nav>
+            <a href="#contact" class="btn-terracotta px-6 py-2 rounded-full text-sm font-semibold shadow-md">Get a Free Estimate</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000" alt="Beautiful Home Renovation" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center text-white px-6 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl mb-6">Trusted Family Craftsmanship for Your Home</h1>
+            <p class="text-lg md:text-xl mb-8 font-light max-w-2xl mx-auto">Residential, commercial, and industrial construction across Orange County — licensed, insured, and bonded.</p>
+            <a href="#contact" class="btn-terracotta px-10 py-4 rounded-full text-lg font-bold shadow-xl inline-block">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Stats Ribbon -->
+    <section class="bg-sand py-12 border-y border-stone-200">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center">
+                    <span class="text-terracotta text-3xl mb-2">🛡️</span>
+                    <h3 class="text-xl font-semibold uppercase tracking-widest text-stone-700">Licensed & Insured</h3>
+                </div>
+                <div class="flex flex-col items-center">
+                    <span class="text-terracotta text-3xl mb-2">⭐</span>
+                    <h3 class="text-xl font-semibold uppercase tracking-widest text-stone-700">28 Five-Star Reviews</h3>
+                </div>
+                <div class="flex flex-col items-center border-stone-300">
+                    <span class="text-terracotta text-3xl mb-2">🏗️</span>
+                    <h3 class="text-xl font-semibold uppercase tracking-widest text-stone-700">Top 18% CA Contractors</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center mb-20">Expert Craftsmanship Services</h2>
+            
+            <!-- Painting -->
+            <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+                <img src="https://images.unsplash.com/photo-1562663474-6cbb3fee4c77?auto=format&fit=crop&q=80&w=800" alt="Interior Painting" class="service-image shadow-2xl">
+                <div>
+                    <h3 class="text-3xl mb-4">Interior & Exterior Painting</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">Our painting services breathe new life into your home with premium finishes and meticulous attention to detail. From modern interiors to durable exterior coatings, we ensure lasting beauty and protection.</p>
+                </div>
+            </div>
+
+            <!-- Drywall & Fencing -->
+            <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-3xl mb-4">Drywall, Fencing & Trim</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">Expert drywall repair and installation for seamless walls, plus quality fence building for privacy and curb appeal. We also handle door and window trim, fascia boards, and baseboards.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1549411984-75ca4647313a?auto=format&fit=crop&q=80&w=800" alt="Wooden Fencing" class="service-image shadow-2xl order-1 md:order-2">
+            </div>
+
+            <!-- Stucco & Deck -->
+            <div class="grid md:grid-cols-2 gap-16 items-center mb-24">
+                <img src="https://images.unsplash.com/photo-1510627489930-0c1b0ba8fa75?auto=format&fit=crop&q=80&w=800" alt="Deck Renovation" class="service-image shadow-2xl">
+                <div>
+                    <h3 class="text-3xl mb-4">Stucco & Deck Renovation</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">Specializing in durable stucco finishes and deck renovation including waterproof decking. We create outdoor living spaces built to last in the Southern California climate.</p>
+                </div>
+            </div>
+
+            <!-- General Construction -->
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <h3 class="text-3xl mb-4">General Construction</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">As licensed general contractors (CSLB B license), we handle residential, commercial, and industrial projects — from minor repairs to major renovations. Family-owned means your project gets personal care.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=800" alt="General Construction" class="service-image shadow-2xl order-1 md:order-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="bg-stone-100 py-24">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl text-center mb-16">Why Choose Barragan Builders</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-2xl shadow-lg border-t-4 border-terracotta">
+                    <div class="text-4xl mb-6">🏠</div>
+                    <h3 class="text-2xl mb-4">Family-Owned Values</h3>
+                    <p class="text-stone-600">Run by husband and wife team Asuncion and Heidi Barragan, we treat every home as if it were our own. Based in San Juan Capistrano, serving all of Orange County.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-lg border-t-4 border-terracotta">
+                    <div class="text-4xl mb-6">🛡️</div>
+                    <h3 class="text-2xl mb-4">Fully Licensed & Insured</h3>
+                    <p class="text-stone-600">CSLB licensed (B: General Building), $2M liability insurance, bonded, and workers' comp covered. BuildZoom score of 97 — top 18% in California.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-lg border-t-4 border-terracotta">
+                    <div class="text-4xl mb-6">🔨</div>
+                    <h3 class="text-2xl mb-4">Versatile Craftsmanship</h3>
+                    <p class="text-stone-600">From intricate paint jobs to structural renovations, our team possesses the diverse skillset needed to handle any home improvement project.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews / Social Proof -->
+    <section id=”reviews” class=”bg-sand py-24”>
+        <div class=”container mx-auto px-6 text-center max-w-4xl”>
+            <h2 class=”text-4xl mb-8”>Trusted by Our Neighbors</h2>
+            <div class=”flex flex-col md:flex-row items-center justify-center gap-8”>
+                <div class=”bg-white p-8 rounded-2xl shadow-lg max-w-sm”>
+                    <div class=”text-terracotta text-4xl mb-4”>⭐⭐⭐⭐⭐</div>
+                    <p class=”text-xl font-semibold text-stone-800 mb-2”>5.0 Stars on Nextdoor</p>
+                    <p class=”text-stone-600”>28 five-star recommendations from Orange County neighbors</p>
+                </div>
+                <div class=”bg-white p-8 rounded-2xl shadow-lg max-w-sm”>
+                    <div class=”text-terracotta text-4xl mb-4”>🏆</div>
+                    <p class=”text-xl font-semibold text-stone-800 mb-2”>Neighborhood Favorite</p>
+                    <p class=”text-stone-600”>Recognized as a Neighborhood Favorite in Mission Viejo's Aliso Villas community</p>
+                </div>
+                <div class=”bg-white p-8 rounded-2xl shadow-lg max-w-sm”>
+                    <div class=”text-terracotta text-4xl mb-4”>🛡️</div>
+                    <p class=”text-xl font-semibold text-stone-800 mb-2”>BuildZoom Score: 97</p>
+                    <p class=”text-stone-600”>Ranked in the top 18% of 336,931 licensed California contractors</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="contact" class="bg-charcoal py-24 text-white text-center">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <h2 class="text-4xl mb-6">Ready to Start Your Project?</h2>
+            <p class="text-stone-400 mb-10 text-lg">Contact us today for a free, no-obligation estimate and experience the Barragan family difference.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="tel:+19493557041" class="btn-terracotta px-12 py-5 rounded-full text-xl font-bold shadow-2xl inline-block">Call (949) 355-7041</a>
+                <a href="mailto:barraganconstruction8@gmail.com" class="border-2 border-white text-white px-12 py-5 rounded-full text-xl font-bold shadow-2xl inline-block hover:bg-white/10 transition">Email Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 py-12 text-stone-500 text-sm">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <div class="text-white text-xl font-bold mb-2">Barragan Builders LLC</div>
+                <p>San Juan Capistrano, CA • Serving All Orange County</p>
+            </div>
+            <div class="flex flex-col items-center md:items-start space-y-2 mb-6 md:mb-0">
+                <a href="https://www.instagram.com/barragan_construction/" target="_blank" rel="noopener" class="hover:text-terracotta">Instagram</a>
+                <p>(949) 355-7041</p>
+                <p>barraganconstruction8@gmail.com</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p>&copy; 2026 Barragan Builders LLC. All rights reserved.</p>
+                <p class="mt-1">CSLB #1089709 &amp; #1121313</p>
+                <p class="mt-1">Powered by <a href="https://etitechnology.com" class="text-terracotta hover:underline" target="_blank" rel="noopener">ETI Technology</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
